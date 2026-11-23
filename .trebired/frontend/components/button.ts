@@ -23,58 +23,58 @@ export const button = {
     md: { fontSize: "0.875rem", height: "2.5rem", paddingInline: "1rem" },
     sm: { fontSize: "0.8rem", height: "2.25rem", paddingInline: "0.875rem" },
   },
-  tones: {
+  variants: {
     accent: {
-      background: secondary,
-      borderColor: secondary,
+      bg: secondary,
+      border: secondary,
       color: white,
-      states: {
-        hover: { background: token.colorMix(secondary, "90%", "white"), borderColor: token.colorMix(secondary, "90%", "white"), color: white },
+      state: {
+        hover: { bg: token.colorMix(secondary, "90%", "white"), border: token.colorMix(secondary, "90%", "white"), color: white },
       },
     },
     chip: {
-      background: white,
-      borderColor: semantic.borderSurface1,
+      bg: white,
+      border: semantic.borderSurface1,
       borderWidth: "1px",
       color: semantic.textColor,
-      states: {
-        hover: { background: semantic.surface2, borderColor: semantic.borderSurface1, color: semantic.textColor },
+      state: {
+        hover: { bg: semantic.surface2, border: semantic.borderSurface1, color: semantic.textColor },
       },
     },
     ghost: {
-      background: "transparent",
-      borderColor: "transparent",
+      bg: "transparent",
+      border: "transparent",
       color: semantic.textColor,
-      states: {
-        hover: { background: semantic.surface2, borderColor: "transparent", color: semantic.textColor },
+      state: {
+        hover: { bg: semantic.surface2, border: "transparent", color: semantic.textColor },
       },
     },
     highlight: {
-      background: primary,
-      borderColor: primary,
+      bg: primary,
+      border: primary,
       color: white,
-      states: {
-        hover: { background: token.colorMix(primary, "92%", "white"), borderColor: token.colorMix(primary, "92%", "white"), color: white },
+      state: {
+        hover: { bg: token.colorMix(primary, "92%", "white"), border: token.colorMix(primary, "92%", "white"), color: white },
       },
     },
     outline: {
-      background: "transparent",
-      borderColor: token.colorMix(white, "24%", "transparent"),
+      bg: "transparent",
+      border: token.colorMix(white, "24%", "transparent"),
       color: white,
-      states: {
+      state: {
         hover: {
-          background: token.colorMix(white, "10%", "transparent"),
-          borderColor: token.colorMix(white, "38%", "transparent"),
+          bg: token.colorMix(white, "10%", "transparent"),
+          border: token.colorMix(white, "38%", "transparent"),
           color: white,
         },
       },
     },
     white: {
-      background: white,
-      borderColor: white,
+      bg: white,
+      border: white,
       color: primary,
-      states: {
-        hover: { background: token.colorMix(white, "90%", primary), borderColor: token.colorMix(white, "90%", primary), color: primary },
+      state: {
+        hover: { bg: token.colorMix(white, "90%", primary), border: token.colorMix(white, "90%", primary), color: primary },
       },
     },
   },

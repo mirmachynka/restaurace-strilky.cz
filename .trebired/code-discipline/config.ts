@@ -1,9 +1,9 @@
 import { defineConfig } from "@trebired/code-discipline";
 
 export default defineConfig({
-    forVersion: "7.2.1",
+    forVersion: "8.0.0",
     presets: {
-      use: ["@trebired/configs"],
+      use: ["@trebired/configs/code-discipline/preset_01"],
     },
     rules: {
       bannedPatterns: {

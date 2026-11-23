@@ -1,4 +1,4 @@
-import { Icon, MapEmbed, TextLink } from "@trebired/frontend/react";
+import { Icon, MapEmbed } from "@trebired/frontend/react";
 import { createLocalTranslator } from "@trebired/i18n";
 import type { I18nTranslator } from "@trebired/i18n";
 
@@ -51,16 +51,16 @@ function Contact() {
     </div>
 
     <div className="contact__tiles">
-    <TextLink className="contact__tile" href={contactPhoneHref}>
+    <a className="contact__tile" href={contactPhoneHref}>
     <span className="contact__tile-icon"><Icon aria-hidden="true" spec={ICON_PHONE} /></span>
     <span className="contact__tile-label">{translate("phone")}</span>
     <span className="contact__tile-value">{contactPhone}</span>
-    </TextLink>
-    <TextLink className="contact__tile" href={contactHref}>
+    </a>
+    <a className="contact__tile" href={contactHref}>
     <span className="contact__tile-icon"><Icon aria-hidden="true" spec={ICON_MAIL} /></span>
     <span className="contact__tile-label">{translate("email")}</span>
     <span className="contact__tile-value">{contactEmail}</span>
-    </TextLink>
+    </a>
     </div>
 
     <ContactAddresses translate={translate} />

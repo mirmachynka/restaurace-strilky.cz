@@ -1,7 +1,10 @@
 import { defineConfig } from "@trebired/startup/config";
 
 export default defineConfig({
-    forVersion: "0.7.1",
+    forVersion: "0.9.0",
+    presets: {
+      use: ["@trebired/configs/startup/preset_01"],
+    },
     lifecycle: {
       shutdownTimeoutMs: 5000,
     },

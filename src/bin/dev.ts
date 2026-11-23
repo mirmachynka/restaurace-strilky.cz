@@ -75,6 +75,6 @@ await runStartup({
       ],
     },
     logger,
-    messageData: { port, product: { name: identity.displayName, version: identity.version } },
+    templateData: { port, product: { name: identity.displayName, version: identity.version } },
     terminate: (exitCode: number) => process.exit(exitCode),
 });

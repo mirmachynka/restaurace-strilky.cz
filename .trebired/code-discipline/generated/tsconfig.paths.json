@@ -4,9 +4,6 @@
       "#0j5v09p24ykm": [
         "../../../src/frontend/icon_specs.ts"
       ],
-      "#0wu4h8i1cqp4": [
-        "../../../src/frontend/components/chrome/language/styles.scss"
-      ],
       "#11t2u7sblpl8": [
         "../../../src/frontend/shared/routes.ts"
       ],
@@ -46,9 +43,6 @@
       "#5z9ydq7cz53q": [
         "../../../src/frontend/components/domain/hero/styles.scss"
       ],
-      "#72opuou5b6ws": [
-        "../../../src/frontend/shared/content_island.tsx"
-      ],
       "#7c3q4mq62aih": [
         "../../../src/frontend/components/chrome/header/i18n/cs.ts"
       ],
@@ -73,9 +67,6 @@
       "#ckwctbjthe9o": [
         "../../../src/frontend/components/domain/venues/parts.tsx"
       ],
-      "#cvspqei2yixz": [
-        "../../../src/frontend/components/chrome/language/i18n/en.ts"
-      ],
       "#dm27ycw9hpw9": [
         "../../i18n/config.ts"
       ],
@@ -96,9 +87,6 @@
       ],
       "#fj03d91mfw5h": [
         "../../../src/bin/shared/logger.ts"
-      ],
-      "#gfb4hgb24tch": [
-        "../../../src/frontend/shared/chrome_roots.tsx"
       ],
       "#ghznwuz4a4a7": [
         "../../../src/bin/frontend/seo.ts"
@@ -148,9 +136,6 @@
       "#r7xyezt17nru": [
         "../../frontend/components/index.ts"
       ],
-      "#rqlf31rhsl79": [
-        "../../../src/frontend/components/chrome/language/i18n/cs.ts"
-      ],
       "#sbpabyhqi03y": [
         "../../../src/frontend/components/chrome/page/styles.scss"
       ],
@@ -168,6 +153,9 @@
       ],
       "#vrb20aref0dk": [
         "../../../src/frontend/components/domain/menu/styles.scss"
+      ],
+      "#wkrthl7h6iq6": [
+        "../../frontend/links.ts"
       ],
       "#x14c7bfcdk9s": [
         "../../../src/frontend/components/domain/contact/styles.scss"

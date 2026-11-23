@@ -1,3 +1,4 @@
+import { frontendFrameAttrs } from "@trebired/frontend";
 import { createLocalTranslator } from "@trebired/i18n";
 
 import { MENU_IFRAME_URL } from "#gite3w3i4071";
@@ -17,6 +18,7 @@ function LunchMenu() {
 
     <div className="menu__frame">
     <iframe
+    {...frontendFrameAttrs()}
     className="menu__iframe"
     loading="lazy"
     src={MENU_IFRAME_URL}

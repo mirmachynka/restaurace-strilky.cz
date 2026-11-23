@@ -4,6 +4,13 @@ All notable changes to `restaurace-strilky-cz` will be documented here.
 
 This project follows semantic versioning once published.
 
+## 1.3.0
+
+- Moved to `@trebired/frontend` 32.1.1. Every page is rendered on the server and nothing is hydrated: the header menu, the language switch, the photo lightbox and the map are bound by the runtime from the server markup.
+- The language switcher is the package's own `LocaleSwitcher`, and the header links come from `.trebired/frontend/links.ts`.
+- Fixed the lunch menu frame never showing: it lacked the frame attribute, so the unverified frame guard hid it.
+- Fixed the contact tiles shrinking to their text; they are plain cards, not text links.
+
 ## 1.2.1
 
 - Moved to `@trebired/frontend` 13.11.1, which changes the graph cards this site does not use. The header is unchanged.

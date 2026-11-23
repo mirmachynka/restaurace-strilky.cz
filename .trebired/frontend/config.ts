@@ -9,7 +9,7 @@ import { interactions, runtime, semantics } from "./theme";
 import { breakpoints, typography } from "./typography";
 
 export default defineConfig({
-    forVersion: "13.14.0",
+    forVersion: "32.1.0",
     assets: {
       fonts: {
         families: {
@@ -29,7 +29,6 @@ export default defineConfig({
         sans: '"Inter", sans-serif',
       },
       icons: {
-        endpoint: false,
         mode: "static",
         packs: ["remixicon"],
         specs: ALL_ICON_SPECS,

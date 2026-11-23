@@ -5,12 +5,10 @@ import type { SiteLanguage } from "./policy";
 
 type LanguageState = {
   language: SiteLanguage;
-  setLanguage: (language: SiteLanguage) => void;
 };
 
 function useLanguage(): LanguageState {
-  const { locale, setLocale } = useLocale();
-  return { language: (locale || DEFAULT_LANGUAGE) as SiteLanguage, setLanguage: setLocale };
+  return { language: (useLocale().locale || DEFAULT_LANGUAGE) as SiteLanguage };
 }
 
 export { useLanguage };
