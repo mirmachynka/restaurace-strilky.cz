@@ -3,6 +3,7 @@ import { MEDIA_ICON_SPECS } from "@trebired/frontend";
 export const ICON_ARROW_DOWN = "remixicon:arrow-down-s-line";
 export const ICON_CALENDAR = "remixicon:calendar-line";
 export const ICON_CLOSE = "remixicon:close-line";
+export const ICON_DOWNLOAD = "remixicon:download-2-line";
 export const ICON_FACEBOOK = "remixicon:facebook-fill";
 export const ICON_MAIL = "remixicon:mail-line";
 export const ICON_MAP_PIN = "remixicon:map-pin-line";
@@ -18,6 +19,7 @@ export const ALL_ICON_SPECS = [
   ...MEDIA_ICON_SPECS,
   ICON_ARROW_DOWN,
   ICON_BED,
+  ICON_DOWNLOAD,
   ICON_BEER,
   ICON_CALENDAR,
   ICON_CLOSE,

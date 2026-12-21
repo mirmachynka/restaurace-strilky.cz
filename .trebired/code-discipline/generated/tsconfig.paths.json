@@ -52,6 +52,9 @@
       "#888a228i8srs": [
         "../../../src/frontend/components/primitives/button.tsx"
       ],
+      "#a7ta6abcrwnb": [
+        "../../../src/frontend/components/domain/holidays/view.tsx"
+      ],
       "#awbrz278qu5h": [
         "../../../src/frontend/shared/language/use.ts"
       ],
@@ -112,6 +115,12 @@
       "#m25zjyw7g2mj": [
         "../../frontend/components/media.ts"
       ],
+      "#m99mtj59x96j": [
+        "../../../src/frontend/components/domain/holidays/styles.scss"
+      ],
+      "#me3bucmnwcr9": [
+        "../../../src/frontend/components/domain/holidays/i18n/en.ts"
+      ],
       "#mqlupz1ivdro": [
         "../../../src/frontend/ssr/entry.tsx"
       ],
@@ -147,6 +156,9 @@
       ],
       "#sojjxvotax6h": [
         "../../frontend/typography.ts"
+      ],
+      "#u1ebgs6ed3p8": [
+        "../../../src/frontend/components/domain/holidays/i18n/cs.ts"
       ],
       "#v7sa4g4qkjw7": [
         "../../../src/frontend/shared/language/policy.ts"

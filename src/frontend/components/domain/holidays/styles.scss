@@ -1,0 +1,99 @@
+.holidays {
+  gap: 2.5rem;
+}
+
+.holidays__head {
+  display: flex;
+  max-width: 42rem;
+  flex-direction: column;
+  align-self: center;
+  text-align: center;
+}
+
+.holidays__venues {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.holidays__venue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.holidays__venue-title {
+  font-family: var(--tbf-font-family-display, "Playfair Display", Georgia, serif);
+  font-size: clamp(1.5rem, 3vw, 1.875rem);
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.holidays__hours {
+  display: grid;
+  width: 100%;
+  grid-template-columns: fit-content(6.5rem) minmax(0, 1fr);
+  column-gap: 1rem;
+  border: 1px solid var(--border-surface-1);
+  border-radius: 1rem;
+  background: var(--surface-1);
+  margin: 0;
+  padding: 0.25rem 1rem;
+}
+
+.holidays__row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+  padding-block: 0.75rem;
+}
+
+.holidays__row + .holidays__row {
+  border-top: 1px solid var(--border-surface-1);
+}
+
+.holidays__date {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.holidays__value {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.holidays__value--closed {
+  font-weight: 400;
+  color: var(--text-color-muted);
+}
+
+.holidays__time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.holidays__files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .holidays__venues {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+  }
+
+  .holidays__hours {
+    grid-template-columns: auto minmax(0, 1fr);
+    padding-inline: 1.5rem;
+  }
+
+  .holidays__date {
+    white-space: nowrap;
+  }
+}
