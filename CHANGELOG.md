@@ -4,6 +4,10 @@ All notable changes to `restaurace-strilky-cz` will be documented here.
 
 This project follows semantic versioning once published.
 
+## 1.4.0
+
+- Added a Christmas and New Year section under the hero with the holiday opening hours of Restaurace Kulturní dům and Hospoda Gól, and the three printed notices to download as PDF from `/dokumenty/`.
+
 ## 1.3.0
 
 - Moved to `@trebired/frontend` 32.1.1. Every page is rendered on the server and nothing is hydrated: the header menu, the language switch, the photo lightbox and the map are bound by the runtime from the server markup.
